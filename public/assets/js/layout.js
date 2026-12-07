@@ -2,7 +2,7 @@
 (function () {
   const s = document.currentScript, part = s.dataset.part;
   const f = location.pathname.split('/').pop() || 'index.html';
-  const brand = (href, extra) => '<a class="navbar-brand" href="' + href + '">🌱 RK BIBIT ID' + (extra || '') + '</a>';
+  const brand = (href, extra) => '<a class="navbar-brand" href="' + href + '"><img src="assets/img/LOGO.jpeg" alt="RK Bibit ID" height="40" class="me-2">RK BIBIT ID' + (extra || '') + '</a>';
   const nav = (b, items) => '<nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top"><div class="container">' + b +
     '<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Buka menu"><span class="navbar-toggler-icon"></span></button>' +
     '<div class="collapse navbar-collapse justify-content-end" id="menu"><ul class="navbar-nav gap-lg-2">' + items + '</ul></div></div></nav>';
