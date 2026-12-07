@@ -6,7 +6,7 @@
   let data = [], k = 'Semua', q = '';
   const kartu = p => { const h = p.stok < 1;
     return '<div class="col"><article class="card kartu h-100' + (h ? ' habis' : '') + '"><div class="foto"><span class="tag">' + esc(p.kategori) + '</span>' +
-      (p.gambar ? '<img src="img/' + esc(p.gambar) + '" alt="' + esc(p.nama) + '" loading="lazy">' : '<span class="em">' + esc(p.emoji || EMO[p.kategori] || '🌱') + '</span>') +
+      (p.gambar ? '<img src="../uploads/' + esc(p.gambar) + '" alt="' + esc(p.nama) + '" loading="lazy">' : '<span class="em">' + esc(p.emoji || EMO[p.kategori] || '🌱') + '</span>') +
       '</div><div class="card-body d-flex flex-column gap-1"><h3 class="h6 fw-bold mb-0">' + esc(p.nama) + '</h3><p class="small text-secondary mb-1">' + esc(p.ringkas) +
       '</p><div class="d-flex justify-content-between align-items-center mt-auto"><strong>' + rp(p.harga) + '</strong><span class="stok' + (h ? ' x' : '') + '">' + (h ? 'Stok habis' : 'Stok tersedia') +
       '</span></div><a class="btn ' + (h ? 'btn-off' : 'btn-primary') + ' mt-2" href="detail.html?id=' + encodeURIComponent(p.id) + '">Detail</a></div></article></div>'; };
