@@ -13,7 +13,7 @@
     : '<a class="btn btn-lg btn-primary"' + ext + ' href="' + linkWa(t.wa, 'Halo, saya mau pesan ' + p.nama) + '">Pesan lewat WhatsApp</a>' +
       '<a class="btn btn-lg btn-shopee"' + ext + ' href="' + esc(t.shopee) + '">Pesan lewat Shopee</a>' +
       '<a class="btn btn-lg btn-dark"' + ext + ' href="' + esc(t.tiktok) + '">Pesan lewat TikTok Shop</a>';
-  root.innerHTML = '<div class="col-md-6"><div class="foto besar">' + (p.gambar ? '<img src="img/' + esc(p.gambar) + '" alt="' + esc(p.nama) + '">' : '<span class="em">' + esc(p.emoji || EMO[p.kategori] || '🌱') + '</span>') + '</div></div>' +
+  root.innerHTML = '<div class="col-md-6"><div class="foto besar">' + (p.gambar ? '<img src="../uploads/' + esc(p.gambar) + '" alt="' + esc(p.nama) + '">' : '<span class="em">' + esc(p.emoji || EMO[p.kategori] || '🌱') + '</span>') + '</div></div>' +
     '<div class="col-md-6"><small>' + esc(p.kategori) + '</small><h1 class="display-6 fw-bold">' + esc(p.nama) + '</h1><p class="small text-secondary mb-0">' + esc(p.ringkas) + '</p>' +
     '<div class="harga">' + rp(p.harga) + ' <span>/ bibit</span></div>' +
     '<dl class="rinci"><div><dt>Stok</dt><dd>' + (h ? 'Habis' : p.stok + ' bibit') + '</dd></div><div><dt>Tinggi bibit</dt><dd>' + v(p.tinggi) + '</dd></div><div><dt>Kategori</dt><dd>' + esc(p.kategori) + '</dd></div></dl>' +
