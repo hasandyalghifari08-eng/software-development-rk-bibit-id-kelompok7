@@ -197,7 +197,7 @@ $result = mysqli_query($conn, $query);
     <header class="navbar">
         <div class="navbar-inner">
             <div class="brand">
-                <span>🌱</span>
+                <img src="../public/assets/img/LOGO.jpeg" alt="RK Bibit ID" height="36">
                 <span>RK BIBIT ID</span>
                 <span class="brand-badge">Admin</span>
             </div>
